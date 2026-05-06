@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfólio - Diego</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Diego</h1>
+
+    <button onclick="toggleMenu()">☰</button>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <button onclick="alternarTema()">🌙</button>
+</header>
+
+<section id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Meu nome é Diego, tenho 36 anos, meu hobby é futebol e gosto de trabalhar com manutenção de máquinas.</p>
+</section>
+
+<section id="formacao">
+    <h2>Formação</h2>
+    <ul>
+        <li>Manutenção de aeronaves</li>
+        <li>Manutenção automotiva</li>
+        <li>Manutenção de máquinas industriais</li>
+        <li>Inglês básico</li>
+    </ul>
+</section>
+
+<section id="portfolio">
+    <h2>Portfólio</h2>
+    <p>Veja alguns trabalhos:</p>
+    <ul>
+        <li><a href="#">Projeto 1</a></li>
+        <li><a href="#">Projeto 2</a></li>
+    </ul>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+    <form id="formContato">
+        <input type="text" id="nome" placeholder="Nome">
+        <input type="email" id="email" placeholder="E-mail">
+        <textarea id="mensagem" placeholder="Mensagem"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

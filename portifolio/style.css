@@ -1,0 +1,153 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background: #f4f4f4;
+    color: #333;
+    transition: 0.3s;
+}
+
+/* HEADER */
+header {
+    background: #111;
+    color: white;
+    padding: 15px 30px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00bcd4;
+}
+
+/* BOTÃO */
+button {
+    padding: 8px 12px;
+    border: none;
+    background: #00bcd4;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* SEÇÕES */
+section {
+    padding: 100px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    border-left: 5px solid #00bcd4;
+    padding-left: 10px;
+}
+
+/* SOBRE */
+#sobre p {
+    font-size: 18px;
+}
+
+/* FORMAÇÃO */
+#formacao ul {
+    list-style: none;
+}
+
+#formacao li {
+    background: white;
+    margin: 10px 0;
+    padding: 10px;
+    border-left: 5px solid #00bcd4;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* PORTFÓLIO */
+#portfolio ul {
+    list-style: none;
+}
+
+#portfolio li {
+    background: white;
+    margin: 10px 0;
+    padding: 15px;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+#portfolio li:hover {
+    transform: scale(1.03);
+    background: #e0f7fa;
+}
+
+/* FORMULÁRIO */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    resize: none;
+}
+
+/* DARK MODE */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark header {
+    background: #000;
+}
+
+.dark nav a {
+    color: white;
+}
+
+.dark #formacao li,
+.dark #portfolio li {
+    background: #1e1e1e;
+    color: white;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    nav {
+        display: none;
+        flex-direction: column;
+        background: #111;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+}
